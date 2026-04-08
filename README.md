@@ -11,9 +11,6 @@ Key Features
 * Time-based analysis (sales trend)
 * Interactive filtering using slicers
 
-Dashboard Preview
-![Dashboard](dashboard-preview.png)
-
 Tools Used
 
 * Power BI
